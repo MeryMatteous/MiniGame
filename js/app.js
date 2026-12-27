@@ -1,1 +1,13 @@
-console.log('Hello World');
+//Variable
+
+
+
+//Dom
+
+
+
+//Event Listeners
+
+//Function
+
+
